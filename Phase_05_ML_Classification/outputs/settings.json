@@ -1,0 +1,520 @@
+{
+  "predictors": [
+    "blue",
+    "green",
+    "red",
+    "nir",
+    "swir1",
+    "swir2",
+    "ndvi",
+    "ndbi",
+    "ndwi"
+  ],
+  "classes": [
+    "Built-up",
+    "Vegetation/Forest",
+    "Agriculture",
+    "Water",
+    "Barren/Open"
+  ],
+  "python": "3.12.3",
+  "sklearn": "1.10.0",
+  "xgboost": "3.4.1",
+  "numpy": "2.3.3",
+  "joblib": "1.6.0",
+  "models": {
+    "2015_RF": {
+      "params": {
+        "bootstrap": true,
+        "categorical_features": null,
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": null,
+        "max_features": "sqrt",
+        "max_leaf_nodes": null,
+        "max_samples": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 2,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 100,
+        "n_jobs": 1,
+        "oob_score": false,
+        "random_state": 42,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "balanced": true
+    },
+    "2015_SVM": {
+      "params": {
+        "memory": null,
+        "steps": [
+          [
+            "standardscaler",
+            "StandardScaler()"
+          ],
+          [
+            "linear",
+            "LinearSVC(dual=False, max_iter=10000, random_state=42)"
+          ]
+        ],
+        "transform_input": [
+          "X_val"
+        ],
+        "verbose": false,
+        "standardscaler": "StandardScaler()",
+        "linear": "LinearSVC(dual=False, max_iter=10000, random_state=42)",
+        "standardscaler__copy": true,
+        "standardscaler__with_mean": true,
+        "standardscaler__with_std": true,
+        "linear__C": 1.0,
+        "linear__class_weight": null,
+        "linear__dual": false,
+        "linear__fit_intercept": true,
+        "linear__intercept_scaling": 1,
+        "linear__loss": "squared_hinge",
+        "linear__max_iter": 10000,
+        "linear__multi_class": "ovr",
+        "linear__penalty": "l2",
+        "linear__random_state": 42,
+        "linear__tol": 0.0001,
+        "linear__verbose": 0
+      },
+      "balanced": true
+    },
+    "2015_XGBoost": {
+      "params": {
+        "objective": "multi:softprob",
+        "base_score": null,
+        "booster": null,
+        "callbacks": null,
+        "colsample_bylevel": null,
+        "colsample_bynode": null,
+        "colsample_bytree": null,
+        "device": null,
+        "early_stopping_rounds": null,
+        "enable_categorical": true,
+        "eval_metric": null,
+        "feature_types": null,
+        "feature_weights": null,
+        "gamma": null,
+        "grow_policy": null,
+        "importance_type": null,
+        "interaction_constraints": null,
+        "learning_rate": null,
+        "max_bin": null,
+        "max_cat_threshold": null,
+        "max_cat_to_onehot": null,
+        "max_delta_step": null,
+        "max_depth": 4,
+        "max_leaves": null,
+        "min_child_weight": null,
+        "missing": NaN,
+        "monotone_constraints": null,
+        "multi_strategy": null,
+        "n_estimators": 80,
+        "n_jobs": 1,
+        "num_parallel_tree": null,
+        "random_state": 42,
+        "reg_alpha": null,
+        "reg_lambda": null,
+        "sampling_method": null,
+        "scale_pos_weight": null,
+        "subsample": null,
+        "tree_method": null,
+        "validate_parameters": null,
+        "verbosity": null
+      },
+      "balanced": true
+    },
+    "2015_Tree": {
+      "params": {
+        "categorical_features": null,
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": null,
+        "max_features": null,
+        "max_leaf_nodes": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 5,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "random_state": 42,
+        "splitter": "best"
+      },
+      "balanced": true
+    },
+    "2015_KNN": {
+      "params": {
+        "memory": null,
+        "steps": [
+          [
+            "standardscaler",
+            "StandardScaler()"
+          ],
+          [
+            "kneighborsclassifier",
+            "KNeighborsClassifier(algorithm='kd_tree', n_jobs=1)"
+          ]
+        ],
+        "transform_input": [
+          "X_val"
+        ],
+        "verbose": false,
+        "standardscaler": "StandardScaler()",
+        "kneighborsclassifier": "KNeighborsClassifier(algorithm='kd_tree', n_jobs=1)",
+        "standardscaler__copy": true,
+        "standardscaler__with_mean": true,
+        "standardscaler__with_std": true,
+        "kneighborsclassifier__algorithm": "kd_tree",
+        "kneighborsclassifier__leaf_size": 30,
+        "kneighborsclassifier__metric": "minkowski",
+        "kneighborsclassifier__metric_params": null,
+        "kneighborsclassifier__n_jobs": 1,
+        "kneighborsclassifier__n_neighbors": 5,
+        "kneighborsclassifier__p": 2,
+        "kneighborsclassifier__weights": "uniform"
+      },
+      "balanced": false
+    },
+    "2020_RF": {
+      "params": {
+        "bootstrap": true,
+        "categorical_features": null,
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": null,
+        "max_features": "sqrt",
+        "max_leaf_nodes": null,
+        "max_samples": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 2,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 100,
+        "n_jobs": 1,
+        "oob_score": false,
+        "random_state": 42,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "balanced": true
+    },
+    "2020_SVM": {
+      "params": {
+        "memory": null,
+        "steps": [
+          [
+            "standardscaler",
+            "StandardScaler()"
+          ],
+          [
+            "linear",
+            "LinearSVC(dual=False, max_iter=10000, random_state=42)"
+          ]
+        ],
+        "transform_input": [
+          "X_val"
+        ],
+        "verbose": false,
+        "standardscaler": "StandardScaler()",
+        "linear": "LinearSVC(dual=False, max_iter=10000, random_state=42)",
+        "standardscaler__copy": true,
+        "standardscaler__with_mean": true,
+        "standardscaler__with_std": true,
+        "linear__C": 1.0,
+        "linear__class_weight": null,
+        "linear__dual": false,
+        "linear__fit_intercept": true,
+        "linear__intercept_scaling": 1,
+        "linear__loss": "squared_hinge",
+        "linear__max_iter": 10000,
+        "linear__multi_class": "ovr",
+        "linear__penalty": "l2",
+        "linear__random_state": 42,
+        "linear__tol": 0.0001,
+        "linear__verbose": 0
+      },
+      "balanced": true
+    },
+    "2020_XGBoost": {
+      "params": {
+        "objective": "multi:softprob",
+        "base_score": null,
+        "booster": null,
+        "callbacks": null,
+        "colsample_bylevel": null,
+        "colsample_bynode": null,
+        "colsample_bytree": null,
+        "device": null,
+        "early_stopping_rounds": null,
+        "enable_categorical": true,
+        "eval_metric": null,
+        "feature_types": null,
+        "feature_weights": null,
+        "gamma": null,
+        "grow_policy": null,
+        "importance_type": null,
+        "interaction_constraints": null,
+        "learning_rate": null,
+        "max_bin": null,
+        "max_cat_threshold": null,
+        "max_cat_to_onehot": null,
+        "max_delta_step": null,
+        "max_depth": 4,
+        "max_leaves": null,
+        "min_child_weight": null,
+        "missing": NaN,
+        "monotone_constraints": null,
+        "multi_strategy": null,
+        "n_estimators": 80,
+        "n_jobs": 1,
+        "num_parallel_tree": null,
+        "random_state": 42,
+        "reg_alpha": null,
+        "reg_lambda": null,
+        "sampling_method": null,
+        "scale_pos_weight": null,
+        "subsample": null,
+        "tree_method": null,
+        "validate_parameters": null,
+        "verbosity": null
+      },
+      "balanced": true
+    },
+    "2020_Tree": {
+      "params": {
+        "categorical_features": null,
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": null,
+        "max_features": null,
+        "max_leaf_nodes": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 5,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "random_state": 42,
+        "splitter": "best"
+      },
+      "balanced": true
+    },
+    "2020_KNN": {
+      "params": {
+        "memory": null,
+        "steps": [
+          [
+            "standardscaler",
+            "StandardScaler()"
+          ],
+          [
+            "kneighborsclassifier",
+            "KNeighborsClassifier(algorithm='kd_tree', n_jobs=1)"
+          ]
+        ],
+        "transform_input": [
+          "X_val"
+        ],
+        "verbose": false,
+        "standardscaler": "StandardScaler()",
+        "kneighborsclassifier": "KNeighborsClassifier(algorithm='kd_tree', n_jobs=1)",
+        "standardscaler__copy": true,
+        "standardscaler__with_mean": true,
+        "standardscaler__with_std": true,
+        "kneighborsclassifier__algorithm": "kd_tree",
+        "kneighborsclassifier__leaf_size": 30,
+        "kneighborsclassifier__metric": "minkowski",
+        "kneighborsclassifier__metric_params": null,
+        "kneighborsclassifier__n_jobs": 1,
+        "kneighborsclassifier__n_neighbors": 5,
+        "kneighborsclassifier__p": 2,
+        "kneighborsclassifier__weights": "uniform"
+      },
+      "balanced": false
+    },
+    "2025_RF": {
+      "params": {
+        "bootstrap": true,
+        "categorical_features": null,
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": null,
+        "max_features": "sqrt",
+        "max_leaf_nodes": null,
+        "max_samples": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 2,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 100,
+        "n_jobs": 1,
+        "oob_score": false,
+        "random_state": 42,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "balanced": true
+    },
+    "2025_SVM": {
+      "params": {
+        "memory": null,
+        "steps": [
+          [
+            "standardscaler",
+            "StandardScaler()"
+          ],
+          [
+            "linear",
+            "LinearSVC(dual=False, max_iter=10000, random_state=42)"
+          ]
+        ],
+        "transform_input": [
+          "X_val"
+        ],
+        "verbose": false,
+        "standardscaler": "StandardScaler()",
+        "linear": "LinearSVC(dual=False, max_iter=10000, random_state=42)",
+        "standardscaler__copy": true,
+        "standardscaler__with_mean": true,
+        "standardscaler__with_std": true,
+        "linear__C": 1.0,
+        "linear__class_weight": null,
+        "linear__dual": false,
+        "linear__fit_intercept": true,
+        "linear__intercept_scaling": 1,
+        "linear__loss": "squared_hinge",
+        "linear__max_iter": 10000,
+        "linear__multi_class": "ovr",
+        "linear__penalty": "l2",
+        "linear__random_state": 42,
+        "linear__tol": 0.0001,
+        "linear__verbose": 0
+      },
+      "balanced": true
+    },
+    "2025_XGBoost": {
+      "params": {
+        "objective": "multi:softprob",
+        "base_score": null,
+        "booster": null,
+        "callbacks": null,
+        "colsample_bylevel": null,
+        "colsample_bynode": null,
+        "colsample_bytree": null,
+        "device": null,
+        "early_stopping_rounds": null,
+        "enable_categorical": true,
+        "eval_metric": null,
+        "feature_types": null,
+        "feature_weights": null,
+        "gamma": null,
+        "grow_policy": null,
+        "importance_type": null,
+        "interaction_constraints": null,
+        "learning_rate": null,
+        "max_bin": null,
+        "max_cat_threshold": null,
+        "max_cat_to_onehot": null,
+        "max_delta_step": null,
+        "max_depth": 4,
+        "max_leaves": null,
+        "min_child_weight": null,
+        "missing": NaN,
+        "monotone_constraints": null,
+        "multi_strategy": null,
+        "n_estimators": 80,
+        "n_jobs": 1,
+        "num_parallel_tree": null,
+        "random_state": 42,
+        "reg_alpha": null,
+        "reg_lambda": null,
+        "sampling_method": null,
+        "scale_pos_weight": null,
+        "subsample": null,
+        "tree_method": null,
+        "validate_parameters": null,
+        "verbosity": null
+      },
+      "balanced": true
+    },
+    "2025_Tree": {
+      "params": {
+        "categorical_features": null,
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": null,
+        "max_features": null,
+        "max_leaf_nodes": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 5,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "random_state": 42,
+        "splitter": "best"
+      },
+      "balanced": true
+    },
+    "2025_KNN": {
+      "params": {
+        "memory": null,
+        "steps": [
+          [
+            "standardscaler",
+            "StandardScaler()"
+          ],
+          [
+            "kneighborsclassifier",
+            "KNeighborsClassifier(algorithm='kd_tree', n_jobs=1)"
+          ]
+        ],
+        "transform_input": [
+          "X_val"
+        ],
+        "verbose": false,
+        "standardscaler": "StandardScaler()",
+        "kneighborsclassifier": "KNeighborsClassifier(algorithm='kd_tree', n_jobs=1)",
+        "standardscaler__copy": true,
+        "standardscaler__with_mean": true,
+        "standardscaler__with_std": true,
+        "kneighborsclassifier__algorithm": "kd_tree",
+        "kneighborsclassifier__leaf_size": 30,
+        "kneighborsclassifier__metric": "minkowski",
+        "kneighborsclassifier__metric_params": null,
+        "kneighborsclassifier__n_jobs": 1,
+        "kneighborsclassifier__n_neighbors": 5,
+        "kneighborsclassifier__p": 2,
+        "kneighborsclassifier__weights": "uniform"
+      },
+      "balanced": false
+    }
+  },
+  "inputs": {
+    "02/common_valid.tif": "c68819011ba859d8895985c1de6bcfc736ee0ccb6547e691f647c4d0d80d6315",
+    "02/2015.tif": "6b276deffe4ecd9473b8a3dad306ada2e22f77f06ba94059fb03149bc0d55932",
+    "02/2020.tif": "5acce1890581fd81e3330dab1f7f076e229bcc2439fd85492c001f9237cc6a97",
+    "02/2025.tif": "d10042eb2f12ab5c4addcdd527e8849720224bca6469b6c2b92f0da29d43f727",
+    "03/2015.tif": "fd0a06e5c9f69fafc4d3c526d1c90059f2c271677be185cd822c856aa4497d0f",
+    "03/2020.tif": "4b991851b9cfa6b903ae0b4ba1d9f57054854d0922ef3c0e32a7ef2b050eca2f",
+    "03/2025.tif": "9b20f58c2da1c26368f17dd60e776e4d8cf5b1ad069b43001b6f1adc880066e6",
+    "04/features.json": "cf867045b49dcd3825683576c99f0fcd4af0e720ae8623c61cb4a67683e25683",
+    "04/2015_train.csv": "fdbdc8115b1284cbe33d0635cde9c06bfb9d47695902b8df9aded59458afa7a2",
+    "04/2015_validation.csv": "f461abe82e5f720ec6c754dc62fef6a71e2b2fb810728cc0cdf23a7ebf4ec60e",
+    "04/2020_train.csv": "778bba48312a76fa68eba2d5151da3076008fa16995bdc5fa05196bb72b8bc90",
+    "04/2020_validation.csv": "a548af6ea7e58b84a4a09162bee1bb5edec61f1944f3b45ede9df02acbcc20a3",
+    "04/2025_train.csv": "16d65c1a3c2ba05528b01ea57b123845f8879566906283b21aae340b0c262d8a",
+    "04/2025_validation.csv": "171a13512a1e8b330f4d7fa4b1f1b07de12c3590b1d60bf8a423c6ab2c3b9768"
+  }
+}
