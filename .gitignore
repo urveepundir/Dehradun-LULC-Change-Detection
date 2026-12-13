@@ -1,0 +1,8 @@
+/.work/
+/.venv/
+.cache/
+.packages/
+__pycache__/
+*.pyc
+.env
+.DS_Store

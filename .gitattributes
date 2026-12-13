@@ -1,0 +1,6 @@
+* -text
+*.py text eol=lf
+*.md text eol=lf
+Phase_01_Data_Collection/outputs/soi_scenes/*.tif filter=lfs diff=lfs merge=lfs -text
+Phase_02_Preprocessing/outputs/*.tif filter=lfs diff=lfs merge=lfs -text
+Phase_03_Spectral_Indices/outputs/*.tif filter=lfs diff=lfs merge=lfs -text
