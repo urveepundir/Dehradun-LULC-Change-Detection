@@ -1,0 +1,17 @@
+{
+  "rule": "Highest annual validation macro F1",
+  "tie_order": [
+    "RF",
+    "SVM",
+    "XGBoost",
+    "Tree",
+    "KNN"
+  ],
+  "selected": {
+    "2015": "RF",
+    "2020": "SVM",
+    "2025": "RF"
+  },
+  "phase5_sha256": "9919c46a695f7f38405a0810db232ac708251cc11978903d1a143dfc76dc8ff8",
+  "phase4_sha256": "515431843163cfd6b19d8a47dd74c5990de09326ffe4bb0fb3d2529d1b8c4388"
+}

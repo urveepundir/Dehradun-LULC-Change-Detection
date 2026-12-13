@@ -1,0 +1,6 @@
+reference,Built-up,Vegetation/Forest,Agriculture,Water,Barren/Open
+Built-up,100,33,36,20,11
+Vegetation/Forest,34,132,25,7,2
+Agriculture,68,26,91,7,8
+Water,31,13,12,119,25
+Barren/Open,34,10,12,48,96
