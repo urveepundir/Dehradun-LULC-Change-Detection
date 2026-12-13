@@ -1,0 +1,15 @@
+{
+  "year": 2015,
+  "source": "GLC_FCS30D v2",
+  "tiles": [
+    {
+      "url": "https://data.source.coop/portolan-mirrors/glc-fcs30d/glc_fcs30d/2015/E70-E75/2015-E75N30/2015-E75N30.tif",
+      "sha256": "2076626f732768f9c7a09f220e9d30e1bb5bd6c18fa2249cac0cb51425b36a19"
+    },
+    {
+      "url": "https://data.source.coop/portolan-mirrors/glc-fcs30d/glc_fcs30d/2015/E70-E75/2015-E75N35/2015-E75N35.tif",
+      "sha256": "baadc3d0b59a33903264d9e43a2c35fe5148cf60accd22fec4e8fed5f0e07d51"
+    }
+  ],
+  "sha256": "76e3677360e29bfd138f90d959a2dbdb6a2d863b1fa033a2a244786c565f9678"
+}

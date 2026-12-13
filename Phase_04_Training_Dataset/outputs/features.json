@@ -1,0 +1,80 @@
+{
+  "predictors": [
+    "blue",
+    "green",
+    "red",
+    "nir",
+    "swir1",
+    "swir2",
+    "ndvi",
+    "ndbi",
+    "ndwi"
+  ],
+  "target": "class_id",
+  "classes": [
+    "Built-up",
+    "Vegetation/Forest",
+    "Agriculture",
+    "Water",
+    "Barren/Open"
+  ],
+  "block_pixels": 80,
+  "edge_pixels": 4,
+  "seed": 4804,
+  "GLC_FCS30D": [
+    [
+      190
+    ],
+    [
+      51,
+      52,
+      61,
+      62,
+      71,
+      72,
+      81,
+      82,
+      91,
+      92,
+      120,
+      121,
+      122,
+      130
+    ],
+    [
+      10,
+      11,
+      12,
+      20
+    ],
+    [
+      210
+    ],
+    [
+      150,
+      152,
+      153,
+      200,
+      201,
+      202
+    ]
+  ],
+  "Esri": [
+    [
+      7
+    ],
+    [
+      2,
+      11
+    ],
+    [
+      5
+    ],
+    [
+      1
+    ],
+    [
+      8
+    ]
+  ]
+}

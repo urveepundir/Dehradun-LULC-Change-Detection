@@ -1,0 +1,53 @@
+{
+  "rows": 13941,
+  "split_counts": {
+    "train": 8279,
+    "test": 2881,
+    "validation": 2781
+  },
+  "min_cross_split_metres": {
+    "train_validation": 270.0,
+    "train_test": 270.0,
+    "validation_test": 270.0
+  },
+  "shared_blocks_between_splits": 0,
+  "missing_fields": 0,
+  "within_year_duplicate_pixels": 0,
+  "verified_features": [
+    "blue",
+    "green",
+    "red",
+    "nir",
+    "swir1",
+    "swir2",
+    "ndvi",
+    "ndbi",
+    "ndwi"
+  ],
+  "label_type": "Spatially held-out map labels. No field validation.",
+  "sha256": {
+    "features.json": "cf867045b49dcd3825683576c99f0fcd4af0e720ae8623c61cb4a67683e25683",
+    "spatial_split.tif": "92b870060a97854b0f30fcf939bf1b70ebf5b094d44b124462c751012e2a156c",
+    "sampling.csv": "d08298c960d793c7d30b4b7c9192d6e41d9d8bf5635d171ad8d201e600aa2412",
+    "2015.csv": "0fd814874360f05ae47fe75f87c86866e9d837b7e31b59c93e6f06700f7aebff",
+    "labels_2015.tif": "d65107047ce2c4fa19c432fa5ed3a7b8519612c821d9a1978c030e1c5ce49ac6",
+    "2015_counts.csv": "b06667dfaf680e253d576ff1232545ba247344eddb6380114ab39ac19a68f99f",
+    "2015_train.csv": "fdbdc8115b1284cbe33d0635cde9c06bfb9d47695902b8df9aded59458afa7a2",
+    "2015_validation.csv": "f461abe82e5f720ec6c754dc62fef6a71e2b2fb810728cc0cdf23a7ebf4ec60e",
+    "2015_test.csv": "e983ab1b74510ea196badead10ae14a15e84f64dbcc3687453a528765ff52dc5",
+    "2020.csv": "14f386ed961953f21da503cdcb2f8989da01e228717621479dbf8b9e87aad2c1",
+    "labels_2020.tif": "95e4b8496661ca32eadf76de4b73cfc0663db2acaeb3226fdbe4d4ff7d419b17",
+    "2020_counts.csv": "664d36385e9ff80d281fd4fe889fd1798d9c4c45b2c3418561911edc7c538b17",
+    "2020_train.csv": "778bba48312a76fa68eba2d5151da3076008fa16995bdc5fa05196bb72b8bc90",
+    "2020_validation.csv": "a548af6ea7e58b84a4a09162bee1bb5edec61f1944f3b45ede9df02acbcc20a3",
+    "2020_test.csv": "e535f7d79bfb4069a5a329ea71f324b9621f4301a070451a22898dbbcb9079e4",
+    "2025.csv": "60d78449182b813f10c555de8079650cfda1b5be92b087c00b2ac1369d916dce",
+    "labels_2025.tif": "016e1c83d31beee8da5524dd47769b1f947b1baf5cb002704cde59b2a77bd9f9",
+    "2025_counts.csv": "664d36385e9ff80d281fd4fe889fd1798d9c4c45b2c3418561911edc7c538b17",
+    "2025_train.csv": "16d65c1a3c2ba05528b01ea57b123845f8879566906283b21aae340b0c262d8a",
+    "2025_validation.csv": "171a13512a1e8b330f4d7fa4b1f1b07de12c3590b1d60bf8a423c6ab2c3b9768",
+    "2025_test.csv": "574378af57afd8c40e2601b56c3c2441e7042a4ce387a8f1a2466e3efb81cb47",
+    "quality.csv": "bd6f1323168a761adffd3a3e401698d2b223238b18713984d0edba67746e2e55",
+    "source_counts.csv": "4003ea9f690cff91af351217328a91ec2ccefc22dcedafef0d05bd1ecb504911"
+  }
+}

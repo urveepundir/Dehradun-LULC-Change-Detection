@@ -1,0 +1,13 @@
+{
+  "year": 2020,
+  "source": "Esri / Impact Observatory Sentinel-2 annual land cover",
+  "tiles": [
+    {
+      "url": "https://ic.imagery1.arcgis.com/arcgis/rest/services/Sentinel2_10m_LandCover/ImageServer/exportImage?bbox=170670.0%2C3317910.0%2C240840.0%2C3437640.0&bboxSR=32644&imageSR=32644&size=2339%2C3991&format=tiff&pixelType=U8&interpolation=RSP_NearestNeighbor&adjustAspectRatio=false&mosaicRule=%7B%22mosaicMethod%22%3A+%22esriMosaicLockRaster%22%2C+%22lockRasterIds%22%3A+%5B4%5D%7D&renderingRule=%7B%22rasterFunction%22%3A+%22None%22%7D&f=image",
+      "sha256": "4f0737412c392cd4ce2531420e0eb5321fdc206d0705c6ba146540b687d52203"
+    }
+  ],
+  "sha256": "8e7ec2019b655eea96a9d9c4144dd8bdcfce04b0d47a5239a22a98fc25e0fd47",
+  "year_query": "https://ic.imagery1.arcgis.com/arcgis/rest/services/Sentinel2_10m_LandCover/ImageServer/query?f=json&where=Year%3D2020&returnIdsOnly=true",
+  "object_id": 4
+}
