@@ -1,0 +1,21 @@
+{
+  "grid_epsg": 32644,
+  "shape": [
+    3991,
+    2339
+  ],
+  "district_pixels": 3448459,
+  "common_valid": 3447903,
+  "excluded": 556,
+  "checks": "QA edge cases, input hashes, all band values, counts, source dates, common mask",
+  "boundary_sha256": "745dafa1f358781de25b8eaf573f25bab8ffeee3cb9b4a1e7fba01e8bc8863b6",
+  "sha256": {
+    "2015.tif": "6b276deffe4ecd9473b8a3dad306ada2e22f77f06ba94059fb03149bc0d55932",
+    "2015_quality.tif": "82f6cffd6ef590c0e26f7966781ce58eb2d2df0e949f3b07d6fc7b5d6cd5392e",
+    "2020.tif": "5acce1890581fd81e3330dab1f7f076e229bcc2439fd85492c001f9237cc6a97",
+    "2020_quality.tif": "9fd3c94abe8b07d22e3e88936ce6ba80d1fd22214984116d13c4ce44a920ebed",
+    "2025.tif": "d10042eb2f12ab5c4addcdd527e8849720224bca6469b6c2b92f0da29d43f727",
+    "2025_quality.tif": "eb6366f4905436a879278dff7dcd65ed1532ce06bdf88430d0b6d9fe311996a0",
+    "common_valid.tif": "c68819011ba859d8895985c1de6bcfc736ee0ccb6547e691f647c4d0d80d6315"
+  }
+}
