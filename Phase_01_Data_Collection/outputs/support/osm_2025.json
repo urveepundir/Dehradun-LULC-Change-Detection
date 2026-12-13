@@ -1,0 +1,8 @@
+{
+  "url": "https://download.geofabrik.de/asia/india/central-zone-250101.osm.pbf",
+  "snapshot": "2025-01-01",
+  "sha256": "e78bdccd6305a9f35ff6a002e2267aa2162c37bd9e3a91445f342fb2fb0de768",
+  "roads": 33329,
+  "places": 966,
+  "invalid_ways_in_source": 0
+}

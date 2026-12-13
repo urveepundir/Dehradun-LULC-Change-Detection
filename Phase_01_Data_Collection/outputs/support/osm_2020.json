@@ -1,0 +1,8 @@
+{
+  "url": "https://download.geofabrik.de/asia/india-200101.osm.pbf",
+  "snapshot": "2020-01-01",
+  "sha256": "48a393b8c0a9951c62876fe3da3352dc283b9d0cddfad7f71905d784778c4223",
+  "roads": 10844,
+  "places": 223,
+  "invalid_ways_in_source": 0
+}

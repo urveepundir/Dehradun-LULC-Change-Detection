@@ -1,0 +1,15 @@
+file,year,source,units,count,sha256
+elevation.tif,,Copernicus DEM GLO-30,metres,3448459,acc660376550f73660a3347b3ed01d9177db65af500b9f8279406ec306ce7c95
+slope.tif,,Copernicus DEM GLO-30,degrees,3448459,05c2033607e9f92e5cf5bb7819250787c13ac57aff2af083a6ad835c6279d5c0
+population_2015.tif,2015,https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_POP_GLOBE_R2023A/GHS_POP_E2015_GLOBE_R2023A_54009_100/V1-0/tiles/GHS_POP_E2015_GLOBE_R2023A_54009_100_V1_0_R6_C26.zip,people per cell,310957,be50f2e1947f4db4c17f86174ac0b90135b79abd6734f9a92468d5a172c172d3
+built_surface_2015.tif,2015,https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_BUILT_S_GLOBE_R2023A/GHS_BUILT_S_E2015_GLOBE_R2023A_54009_100/V1-0/tiles/GHS_BUILT_S_E2015_GLOBE_R2023A_54009_100_V1_0_R6_C26.zip,square metres per cell,310957,d1b0c66328bb4b4b3e18929c01624a383ed2209d318cf661954bbe3900f3fce5
+roads_2015.geojson,2015,https://download.geofabrik.de/asia/india-150101.osm.pbf,OSM features,3001,bc30e5f3706627dfba810c10197d6e3c5ad317e54211e03242beaf10fa817f66
+settlements_2015.geojson,2015,https://download.geofabrik.de/asia/india-150101.osm.pbf,OSM features,210,cf8c3e6bdb7e15db256b311886c1e34ba1f3c157cf6f80b34f1d28eac09fbe3c
+population_2020.tif,2020,https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_POP_GLOBE_R2023A/GHS_POP_E2020_GLOBE_R2023A_54009_100/V1-0/tiles/GHS_POP_E2020_GLOBE_R2023A_54009_100_V1_0_R6_C26.zip,people per cell,310957,d083967ed3f414fd045773f4349d7a2a9f471db32d8e0db9c2646afea8104ab9
+built_surface_2020.tif,2020,https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_BUILT_S_GLOBE_R2023A/GHS_BUILT_S_E2020_GLOBE_R2023A_54009_100/V1-0/tiles/GHS_BUILT_S_E2020_GLOBE_R2023A_54009_100_V1_0_R6_C26.zip,square metres per cell,310957,f166d86663d9cf47595e2889211932b704ed0afc97ed44edb1153d93afff8fde
+roads_2020.geojson,2020,https://download.geofabrik.de/asia/india-200101.osm.pbf,OSM features,10844,ac0c239acba0a4dd27136468e482c4f3608f54d709956ca1f61e87b52454a701
+settlements_2020.geojson,2020,https://download.geofabrik.de/asia/india-200101.osm.pbf,OSM features,223,a8c0bd4027d894fd631118fb570a01b95132b7dd583227d7012a201d7bb8d3ca
+population_2025.tif,2025,https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_POP_GLOBE_R2023A/GHS_POP_E2025_GLOBE_R2023A_54009_100/V1-0/tiles/GHS_POP_E2025_GLOBE_R2023A_54009_100_V1_0_R6_C26.zip,people per cell,310957,ec293a26e56c994b06896a080253bd0ed990e3d2e5b7b57b8beae83f5f6935a2
+built_surface_2025.tif,2025,https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_BUILT_S_GLOBE_R2023A/GHS_BUILT_S_E2025_GLOBE_R2023A_54009_100/V1-0/tiles/GHS_BUILT_S_E2025_GLOBE_R2023A_54009_100_V1_0_R6_C26.zip,square metres per cell,310957,d6ec1ec2e87c0d821846ff0bb8b19fe14bd8e3bf42fcca38db9622668bc307b7
+roads_2025.geojson,2025,https://download.geofabrik.de/asia/india/central-zone-250101.osm.pbf,OSM features,33329,2ebc9a99f9be6ceaa7356e39785e62238c80961b0bea098b3f4ba9c5b3aa0bf9
+settlements_2025.geojson,2025,https://download.geofabrik.de/asia/india/central-zone-250101.osm.pbf,OSM features,966,de85e81d726f4831a24f78036e06c36f67ff1bcedf38d9bdc478f0655bbee0df

@@ -1,0 +1,8 @@
+{
+  "url": "https://download.geofabrik.de/asia/india-150101.osm.pbf",
+  "snapshot": "2015-01-01",
+  "sha256": "a204fe2e98ec7743800f4c8a6e5863d8bb2568c5a966933e59294206b30f3e4f",
+  "roads": 3001,
+  "places": 210,
+  "invalid_ways_in_source": 1
+}

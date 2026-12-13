@@ -1,0 +1,10 @@
+{
+  "official_reported_km2": 3088,
+  "original_km2": 3066.98960755171,
+  "SOI_km2": 3099.5895445391125,
+  "LGD_km2": 3099.586121043468,
+  "SOI_minus_original_km2": 200.62980641307132,
+  "original_minus_SOI_km2": 168.0298694256643,
+  "SOI_LGD_symmetric_difference_km2": 0.12844470239600372,
+  "SOI_LGD_iou_percent": 99.99585615739697
+}
