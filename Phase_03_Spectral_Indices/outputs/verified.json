@@ -1,0 +1,21 @@
+{
+  "common_pixels": 3447903,
+  "checks": "All pixels, formulas, masks, range, grid, dates, source hashes and duplicate layers",
+  "tolerance": 2e-07,
+  "max_abs_error": 1.2633029755626524e-07,
+  "sha256": {
+    "2015.tif": "fd0a06e5c9f69fafc4d3c526d1c90059f2c271677be185cd822c856aa4497d0f",
+    "ndvi_2015.tif": "c8dc77ad762a626c7c8c083b59a8bd29d043e5001ee9b411bc0e533d3235644e",
+    "ndbi_2015.tif": "2805e3533b6ae3cbba6ea7b2d3ba989e5e4d78e574eb6260b14470eb20bca45b",
+    "ndwi_2015.tif": "8a687f26f243ab10870388df2d0c1c24b56b414dbcbc8c359ed5b87d38b2d9b5",
+    "2020.tif": "4b991851b9cfa6b903ae0b4ba1d9f57054854d0922ef3c0e32a7ef2b050eca2f",
+    "ndvi_2020.tif": "45cce6beeb48a1752fc951d07d8813fa36348e6e01010b9071f18285278a392e",
+    "ndbi_2020.tif": "671d9373b3fd8b86bf22fc9b11e3d3af3d1c5eef248f59b08eb503703021cbc7",
+    "ndwi_2020.tif": "ebfaa29308bd0efc7a1d9a37eaca3d01973cf92b1caafa96cee96dc9b6aba10e",
+    "2025.tif": "9b20f58c2da1c26368f17dd60e776e4d8cf5b1ad069b43001b6f1adc880066e6",
+    "ndvi_2025.tif": "39179bb38ce005d08a7271555fbf272c57f4d99364d3d5f49d18fe5650e4c668",
+    "ndbi_2025.tif": "9ebb10999c388ea5e8d954492194e7f18d9c4f5db14b370fe2bf570d4ae650b3",
+    "ndwi_2025.tif": "b3c495970c8bb6845422903c39af08a1b1b45af585f58bcb96e027ef7586b045",
+    "statistics.csv": "d0c49e6febb3b5c07b4deb2edc91c43f07cf99d3b063fec6fc9a88ac2a6bb52b"
+  }
+}
